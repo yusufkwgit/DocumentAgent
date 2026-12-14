@@ -2,7 +2,7 @@
 
 Ağrı Belediyesi için ihale dokümanı analiz ve soru-cevap sistemi.
 
-Bu depo aşamalı geliştirilir. **Aşama 6 tamamlandı:** PDF işleme, ChromaDB / yerel dizin, yapılandırılmış çıkarım, kaynaklı soru-cevap, ihale risk analizi/çapraz kontrol, kurumsal PDF rapor üretimi ve Streamlit kullanıcı arayüzü.
+Bu depo aşamalı geliştirilir.  PDF işleme, ChromaDB / yerel dizin, yapılandırılmış çıkarım, kaynaklı soru-cevap, ihale risk analizi/çapraz kontrol, kurumsal PDF rapor üretimi ve Streamlit kullanıcı arayüzü.
 
 Yerel varsayılan LLM: **Ollama**. Ollama yoksa çıkarım kurallı (regex) çalışır; soru-cevap belgeden cümle seçer, uydurmaz. OpenAI/Anthropic yalnızca `.env` + oturum onayı ile.
 
